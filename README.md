@@ -21,6 +21,21 @@ Download this repository (**Code → Download ZIP**, then unzip) or clone it, an
 
 Either way you finish by loading the `extension` folder in your browser yourself: open the extensions page, turn on **Developer mode**, click **Load unpacked**. Details are in [SETUP.md](SETUP.md).
 
+### By hand
+
+If you would rather not run the installer (install [Node.js](https://nodejs.org) 22 or newer first):
+
+1. Put the folder where it will stay. `/kaspr` remembers its path.
+2. In a terminal, go to the `helper` folder and run:
+
+   ```
+   npm ci
+   node src/install-command.js
+   ```
+
+3. Download the speech model, [parakeet-tdt-0.6b-v3-Q8_0.gguf](https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/resolve/main/parakeet-tdt-0.6b-v3-Q8_0.gguf) (about 740 MB), and put it in `.kaspr\models` inside your user folder (`C:\Users\<you>\.kaspr\models`). Create the folders if they are not there.
+4. Open `brave://extensions` (or `chrome://extensions`, `edge://extensions`), turn on **Developer mode**, click **Load unpacked** and choose the `extension` folder.
+
 ## Use
 
 1. In a Claude Code session, type `/kaspr` (add your prototype's folder if the session is not in it).
