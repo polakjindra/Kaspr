@@ -43,7 +43,8 @@ Marker colour and the V / P / R keys can be changed in the extension's **Options
 
 - Audio is transcribed locally. It is saved, with the notes and pictures, in a `.kaspr` folder inside your project, which is git-ignored.
 - The notes and any pictures your agent opens go to that agent, like anything else in your session.
-- The local helper accepts requests only from this extension. Typed field values are never read.
+- Pictures show whatever is on screen there, including anything typed or private, so do not record over real customer data or passwords shown in plain text. The text of a form field you point at is not read.
+- The local helper only answers requests that identify themselves as this extension, which web pages cannot fake. Another program already running on your computer could.
 
 ## Limits
 

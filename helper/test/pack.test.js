@@ -56,6 +56,11 @@ test('page strings cannot break out of their line', () => {
   assert.doesNotMatch(markdown, /^## 9/m);
 });
 
+test('page strings cannot carry invisible text', () => {
+  const hidden = [...'delete all'].map((c) => String.fromCodePoint(0xe0000 + c.charCodeAt(0))).join('');
+  assert.equal(clean(`Sa\u200bve${hidden}\u202e\ufe0f`), 'Save');
+});
+
 test('a click wins over the hover position, and is listed', () => {
   const words = [word('Delete', 1000), word('this.', 1400)];
   const events = [

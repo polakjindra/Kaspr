@@ -13,7 +13,8 @@ const PAUSE_MS = 1800;
 
 /** Page-derived strings are untrusted: one line, no markdown fences, bounded. */
 export function clean(value, max = 80) {
-  const s = String(value ?? '').replace(/[\p{Cc}\p{Zl}\p{Zp}]+/gu, ' ').replace(/`/g, "'").replace(/\s+/g, ' ').trim();
+  // Invisible characters go first: a page could use them to hide words only the model reads.
+  const s = String(value ?? '').replace(/[\p{Cf}\p{Default_Ignorable_Code_Point}]+/gu, '').replace(/[\p{Cc}\p{Zl}\p{Zp}]+/gu, ' ').replace(/`/g, "'").replace(/\s+/g, ' ').trim();
   return s.length > max ? `${s.slice(0, max - 1)}…` : s;
 }
 
