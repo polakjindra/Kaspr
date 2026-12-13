@@ -53,6 +53,10 @@ Marker colour and the V / P / R keys can be changed in the extension's **Options
 - Drawings such as underlines and arrows are often reported only as "a line from X to Y".
 - This is an early version, developed on one computer.
 
+## Licence
+
+[MIT](LICENSE). The bundled Geist font has its own licence (`extension/fonts/LICENSE.txt`).
+
 ## Credits
 
 Speech: NVIDIA Parakeet TDT v3 through [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp). Font: Geist (see `extension/fonts/LICENSE.txt`).
