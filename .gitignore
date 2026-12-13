@@ -1,0 +1,6 @@
+node_modules/
+.kaspr/
+.pointback/
+.claude/
+.mcp.json
+*.zip

@@ -1,0 +1,26 @@
+{
+  "name": "kaspr-helper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/channel.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "setup": "node src/setup.js",
+    "install-command": "node src/install-command.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "overrides": {
+    "koffi": "3.3.6"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "transcribe-cpp": "^0.4.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
